@@ -1,1 +1,17 @@
-[{"description": "Chicken", "amount": 15.0, "category": "Food"}, {"description": "Chicken", "amount": 15.0, "category": "Food"}, {"description": "Burger", "amount": 15.0, "category": "Food"}]
+[
+    {
+        "description": "Chicken",
+        "amount": 15.0,
+        "category": "Food"
+    },
+    {
+        "description": "Burger",
+        "amount": 15.0,
+        "category": "Food"
+    },
+    {
+        "description": "Chicken",
+        "amount": 12.0,
+        "category": "Food"
+    }
+]
